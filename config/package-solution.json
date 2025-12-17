@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "tocenstein-client-side-solution",
+    "id": "979c908b-0b67-4a65-af71-57ef0357ee2d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "tocenstein description"
+      },
+      "longDescription": {
+        "default": "tocenstein description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "tocenstein Feature",
+        "description": "The feature that activates elements of the tocenstein solution.",
+        "id": "3af0e6ec-5615-4d90-ab67-0b871820e6b9",
+        "version": "1.2.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/tocenstein.sppkg"
+  }
+}

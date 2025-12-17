@@ -1,0 +1,60 @@
+.toCenstein { /* контейнер на web part-а */ }
+
+.root { width: 100%; }
+
+.cardLook {
+  background: #f5f5f5;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+  padding: 12px;
+}
+
+.stickyPanel {
+  position: sticky;
+  top: calc(var(--panel-top, 96px) - 90px);
+  max-height: calc(100dvh - var(--panel-top, 96px) - 16px);
+  overflow: auto;
+  z-index: 1;
+}
+
+.tocHeader {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #444;
+}
+
+.tocList { list-style: none; margin: 0; padding: 0; }
+.tocH2  { margin: 0 0 10px 0; }
+
+.tocItem {
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+  color: #444;
+  font-weight: 700;
+  font-size: 12px;
+  padding-left: 18px; 
+  border-radius: 4px;
+  transition: color .2s ease;
+
+  &:hover { color: #0a61d7; }
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    text-align: center;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  &.current { color: #0a61d7; }
+  &.current::before { content: "➤"; } /* "›", "→", "•" */
+}
+

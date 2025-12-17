@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "to-censtein-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/toCenstein/ToCensteinWebPart.js",
+          "manifest": "./src/webparts/toCenstein/ToCensteinWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ToCensteinWebPartStrings": "lib/webparts/toCenstein/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}
